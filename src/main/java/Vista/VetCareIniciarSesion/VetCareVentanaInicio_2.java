@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package Vista.VetCareIniciarSesion;
+package Vista.VetCareIniciarSesion;// voy a dejar le mismo nombre de tu package para que no se rompa el programa
 import java.awt.EventQueue;
 import javax.swing.JFrame;
 import java.awt.Color;
@@ -43,7 +43,7 @@ public class VetCareVentanaInicio_2 {
 			public void run() {
 				try {
 					VetCareVentanaInicio_2 window = new VetCareVentanaInicio_2();
-//					new InicioSesionControlador(window, new UsuarioModelo()); //CONTROLADOR
+					new InicioSesionControlador(window, new UsuarioModelo()); //CONTROLADOR (Samantha:Está línea estaba comentada, eso quizas causaba el error)
 					window.VetCare.setVisible(true);
 				} catch (Exception e) {
 					e.printStackTrace();
@@ -74,7 +74,7 @@ public class VetCareVentanaInicio_2 {
 		VetCare.getContentPane().add(capas);
 		
 		JLabel fondo1 = new JLabel("");
-		fondo1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/fondopatitas2.jpg")));
+		fondo1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/fondopatitas2.jpg"))); 
 		fondo1.setBounds(0, -11, 622, 673);
 		capas.add(fondo1);
 		
