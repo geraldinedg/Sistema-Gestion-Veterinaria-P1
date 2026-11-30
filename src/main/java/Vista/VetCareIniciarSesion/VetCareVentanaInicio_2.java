@@ -68,6 +68,7 @@ public class VetCareVentanaInicio_2 {
 		VetCare.setTitle("VetCare");
 		VetCare.getContentPane().setBackground(new Color(255, 250, 240));
 		VetCare.getContentPane().setLayout(null);
+		VetCare.setResizable(false);//Esto es para desactivar el botón de pantalla completa 
 		
 		JLayeredPane capas = new JLayeredPane();
 		capas.setBounds(-17, 0, 1221, 673);
