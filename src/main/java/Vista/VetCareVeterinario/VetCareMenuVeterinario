@@ -75,6 +75,7 @@ public class VetCareVentanaVeterinario1_2 {
 		VetCareVeterinario.setBounds(85, 25, 1200, 700);
 		VetCareVeterinario.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		VetCareVeterinario.getContentPane().setLayout(null);
+		VetCareVeterinario.setResizable(false);//Esto es para desactivar el botón de pantalla completa
 		
 		JLayeredPane capas = new JLayeredPane();
 		capas.setBounds(0, 0, 1219, 693);
