@@ -1,9 +1,9 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
 package Vista.VetCareIniciarSesion;
-
 import java.awt.EventQueue;
-import Controladores.VetCareInicioSesion.InicioSesionControlador;
-import Modelos.UsuarioModelo;
-
 import javax.swing.JFrame;
 import java.awt.Color;
 import javax.swing.JPanel;
@@ -20,8 +20,13 @@ import javax.swing.JComboBox;
 import javax.swing.DefaultComboBoxModel;
 import javax.swing.border.CompoundBorder;
 import javax.swing.SwingConstants;
+/**
+ *
+ * @author User
+ */
 
-public class VetCareVentanaInicio {
+
+public class VetCareVentanaInicio_2 {
 
 	private JFrame VetCare;
 	private JPasswordField contraseñaInicio;
@@ -37,8 +42,8 @@ public class VetCareVentanaInicio {
 		EventQueue.invokeLater(new Runnable() {
 			public void run() {
 				try {
-					VetCareVentanaInicio window = new VetCareVentanaInicio();
-					new InicioSesionControlador(window, new UsuarioModelo()); //CONTROLADOR
+					VetCareVentanaInicio_2 window = new VetCareVentanaInicio_2();
+//					new InicioSesionControlador(window, new UsuarioModelo()); //CONTROLADOR
 					window.VetCare.setVisible(true);
 				} catch (Exception e) {
 					e.printStackTrace();
@@ -50,7 +55,7 @@ public class VetCareVentanaInicio {
 	/**
 	 * Create the application.
 	 */
-	public VetCareVentanaInicio() {
+	public VetCareVentanaInicio_2() {
 		initialize();
 	}
 
@@ -59,41 +64,30 @@ public class VetCareVentanaInicio {
 	 */
 	private void initialize() {
 		VetCare = new JFrame();
+		VetCare.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareVentanaInicio_2.class.getResource("/imagenes/Vetcarelogo2.png")));
 		VetCare.setTitle("VetCare");
-		VetCare.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareVentanaInicio.class.getResource("/imagenes/Vetcarelogo2.png")));
 		VetCare.getContentPane().setBackground(new Color(255, 250, 240));
 		VetCare.getContentPane().setLayout(null);
 		
 		JLayeredPane capas = new JLayeredPane();
-		capas.setBounds(0, 0, 923, 673);
+		capas.setBounds(-17, 0, 1221, 673);
 		VetCare.getContentPane().add(capas);
 		
 		JLabel fondo1 = new JLabel("");
-		fondo1.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/fondopatitas2.jpg")));
-		fondo1.setBounds(0, -11, 226, 673);
+		fondo1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/fondopatitas2.jpg")));
+		fondo1.setBounds(0, -11, 622, 673);
 		capas.add(fondo1);
-		
-		JLabel icono1 = new JLabel("");
-		capas.setLayer(icono1, 4);
-		icono1.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/perrita.png")));
-		icono1.setBounds(618, 422, 269, 262);
-		capas.add(icono1);
-		
-		JLabel fondo2 = new JLabel("");
-		fondo2.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/fondopatitas2.jpg")));
-		fondo2.setBounds(661, -11, 226, 695);
-		capas.add(fondo2);
 		
 		JPanel panel_2 = new JPanel();
 		capas.setLayer(panel_2, 3);
 		panel_2.setLayout(null);
 		panel_2.setBorder(new CompoundBorder(new LineBorder(new Color(119, 136, 153), 2), new LineBorder(new Color(192, 192, 192), 2)));
 		panel_2.setBackground(new Color(255, 250, 250));
-		panel_2.setBounds(225, 11, 437, 617);
+		panel_2.setBounds(386, 28, 437, 617);
 		capas.add(panel_2);
 		
 		JLabel logo = new JLabel("");
-		logo.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/Imagenes/logoVetcare.png")));
+		logo.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/Vet-.png")));
 		logo.setBackground(new Color(211, 211, 211));
 		logo.setBounds(-15, 11, 424, 383);
 		panel_2.add(logo);
@@ -111,7 +105,7 @@ public class VetCareVentanaInicio {
 		
 		JLabel textoinicio = new JLabel("Inicio de sesión");
 		textoinicio.setForeground(new Color(0, 0, 0));
-		textoinicio.setFont(new Font("Constantia", Font.BOLD, 15));
+		textoinicio.setFont(new Font("Dialog", Font.BOLD, 12));
 		textoinicio.setBounds(109, 387, 130, 14);
 		panel_2.add(textoinicio);
 		
@@ -122,29 +116,29 @@ public class VetCareVentanaInicio {
 	
 		
 		rolElegido.setBackground(new Color(255, 240, 245));
-		rolElegido.setFont(new Font("Constantia", Font.BOLD, 11));
+		rolElegido.setFont(new Font("Dialog", Font.PLAIN, 12));
 		rolElegido.setForeground(new Color(119, 136, 153));
 		rolElegido.setBounds(109, 412, 224, 22);
 		panel_2.add(rolElegido);
 		
 		JLabel icono3 = new JLabel("");
-		icono3.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/gatitochiquito.png")));
+		icono3.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/gatitochiquito.png")));
 		icono3.setBounds(185, 450, 171, 60);
 		panel_2.add(icono3);
 		
 		JLabel texto = new JLabel("Ingrese su contraseña");
 		texto.setForeground(Color.BLACK);
-		texto.setFont(new Font("Constantia", Font.BOLD, 15));
+		texto.setFont(new Font("Dialog", Font.BOLD, 12));
 		texto.setBounds(109, 456, 158, 14);
 		panel_2.add(texto);
 		
 		JLabel icono4 = new JLabel("");
-		icono4.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/gatitochiquito.png")));
+		icono4.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/gatitochiquito.png")));
 		icono4.setBounds(129, 356, 171, 78);
 		panel_2.add(icono4);
 		
 		JLabel texto2 = new JLabel("");
-		texto2.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/patitas.png")));
+		texto2.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/patitas.png")));
 		texto2.setBounds(-33, 11, 205, 111);
 		panel_2.add(texto2);
 		
@@ -160,54 +154,18 @@ public class VetCareVentanaInicio {
 		CaptionContraseñaErronea.setIconTextGap(8);
 		CaptionContraseñaErronea.setHorizontalAlignment(SwingConstants.CENTER);
 		CaptionContraseñaErronea.setHorizontalTextPosition(SwingConstants.RIGHT);
-		CaptionContraseñaErronea.setFont(new Font("Constantia", Font.PLAIN, 11));
+		CaptionContraseñaErronea.setFont(new Font("Dialog", Font.BOLD, 10));
 		CaptionContraseñaErronea.setForeground(new Color(220, 20, 60));
 		CaptionContraseñaErronea.setBounds(93, 498, 252, 20);
 		panel_2.add(CaptionContraseñaErronea);
 		
-		CaptionContraseñaErronea.setVisible(false);//setVisible(true) cuando el usuario escriba la contraseña mal o no escriba alguna y precione Enter
+		JLabel fondo1_1 = new JLabel("");
+		fondo1_1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/fondopatitas2.jpg")));
+		fondo1_1.setBounds(610, 0, 622, 673);
+		capas.add(fondo1_1);
 		
-		JLabel fondo3 = new JLabel("");
-		fondo3.setBounds(225, 0, 437, 778);
-		capas.add(fondo3);
-		fondo3.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/fondopatitas2.jpg")));
-		
-		JLabel incono7 = new JLabel("");
-		capas.setLayer(incono7, 3);
-		incono7.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/gatitosestrellitas.png")));
-		incono7.setBounds(-255, 312, 539, 350);
-		capas.add(incono7);
-		
-		JLabel icono6 = new JLabel("");
-		capas.setLayer(icono6, 3);
-		icono6.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/gatitocafe.png")));
-		icono6.setBounds(32, 239, 216, 219);
-		capas.add(icono6);
-		
-		JLabel icono5 = new JLabel("");
-		capas.setLayer(icono5, 2);
-		icono5.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/perrita.png")));
-		icono5.setBounds(522, 209, 365, 370);
-		capas.add(icono5);
-		
-		JLabel fresas1 = new JLabel("");
-		capas.setLayer(fresas1, 5);
-		fresas1.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/fresitas.png")));
-		fresas1.setBounds(35, 622, 319, 40);
-		capas.add(fresas1);
-		
-		JLabel fresas2 = new JLabel("");
-		capas.setLayer(fresas2, 5);
-		fresas2.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/fresitas.png")));
-		fresas2.setBounds(449, 622, 354, 40);
-		capas.add(fresas2);
-		
-		JLabel fresas = new JLabel("");
-		capas.setLayer(fresas, 4);
-		fresas.setIcon(new ImageIcon(VetCareVentanaInicio.class.getResource("/imagenes/fresitas.png")));
-		fresas.setBounds(250, 622, 354, 40);
-		capas.add(fresas);
-		VetCare.setBounds(210, 25, 900, 700);
+		CaptionContraseñaErronea.setVisible(false);
+		VetCare.setBounds(85, 25, 1200, 700);
 		VetCare.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 	}
 	
@@ -218,6 +176,9 @@ public class VetCareVentanaInicio {
 	public JButton getBotonEnter() { return botonEnter; }
 	public Button getBotonSalida() { return botonSalida; }
 	public JLabel getMensajeError() { return CaptionContraseñaErronea; }
+        
+        public void mostrar() { VetCare.setVisible(true); }
 
-	public void cerrar() { VetCare.dispose(); }
+        public void cerrar()  { VetCare.dispose(); }
 }
+
