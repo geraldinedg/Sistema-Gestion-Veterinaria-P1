@@ -61,6 +61,7 @@ public class VetCareMenuAsistente {
 		VetCareMenuAsistente.setBounds(85, 25, 1200, 700);
 		VetCareMenuAsistente.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		VetCareMenuAsistente.getContentPane().setLayout(null);
+		VetCareMenuAsistente.setResizable(false);//Esto es para desactivar el botón de pantalla completa
 		
 		JLayeredPane layeredPane = new JLayeredPane();
 		layeredPane.setBounds(0, 0, 1284, 661);
