@@ -11,6 +11,10 @@ import javax.swing.JLayeredPane;
 import javax.swing.JLabel;
 import javax.swing.ImageIcon;
 import javax.swing.border.LineBorder;
+
+import Controladores.VetCareInicioSesion.InicioSesionControlador;
+import Modelos.UsuarioModelo;
+
 import java.awt.Font;
 import java.awt.Toolkit;
 import javax.swing.JPasswordField;
@@ -43,7 +47,7 @@ public class VetCareVentanaInicio_2 {
 			public void run() {
 				try {
 					VetCareVentanaInicio_2 window = new VetCareVentanaInicio_2();
-					new InicioSesionControlador(window, new UsuarioModelo()); //CONTROLADOR (Samantha:Está línea estaba comentada, eso quizas causaba el error)
+					//new InicioSesionControlador(window, new UsuarioModelo()); //CONTROLADOR (Samantha:Está línea estaba comentada, eso quizas causaba el error(Efectivamente, falta esa clase, la dejare comentada otra vez)
 					window.VetCare.setVisible(true);
 				} catch (Exception e) {
 					e.printStackTrace();
@@ -64,7 +68,7 @@ public class VetCareVentanaInicio_2 {
 	 */
 	private void initialize() {
 		VetCare = new JFrame();
-		VetCare.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareVentanaInicio_2.class.getResource("/imagenes/Vetcarelogo2.png")));
+		VetCare.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/Vetcarelogo2.png")));
 		VetCare.setTitle("VetCare");
 		VetCare.getContentPane().setBackground(new Color(255, 250, 240));
 		VetCare.getContentPane().setLayout(null);
@@ -75,7 +79,7 @@ public class VetCareVentanaInicio_2 {
 		VetCare.getContentPane().add(capas);
 		
 		JLabel fondo1 = new JLabel("");
-		fondo1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/fondopatitas2.jpg"))); 
+		fondo1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/fondopatitas2.jpg"))); 
 		fondo1.setBounds(0, -11, 622, 673);
 		capas.add(fondo1);
 		
@@ -88,7 +92,7 @@ public class VetCareVentanaInicio_2 {
 		capas.add(panel_2);
 		
 		JLabel logo = new JLabel("");
-		logo.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/Vet-.png")));
+		logo.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/Vet-.png")));
 		logo.setBackground(new Color(211, 211, 211));
 		logo.setBounds(-15, 11, 424, 383);
 		panel_2.add(logo);
@@ -123,7 +127,7 @@ public class VetCareVentanaInicio_2 {
 		panel_2.add(rolElegido);
 		
 		JLabel icono3 = new JLabel("");
-		icono3.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/gatitochiquito.png")));
+		icono3.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/gatitochiquito.png")));
 		icono3.setBounds(185, 450, 171, 60);
 		panel_2.add(icono3);
 		
@@ -134,12 +138,12 @@ public class VetCareVentanaInicio_2 {
 		panel_2.add(texto);
 		
 		JLabel icono4 = new JLabel("");
-		icono4.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/gatitochiquito.png")));
+		icono4.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/gatitochiquito.png")));
 		icono4.setBounds(129, 356, 171, 78);
 		panel_2.add(icono4);
 		
 		JLabel texto2 = new JLabel("");
-		texto2.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/patitas.png")));
+		texto2.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/patitas.png")));
 		texto2.setBounds(-33, 11, 205, 111);
 		panel_2.add(texto2);
 		
@@ -161,7 +165,7 @@ public class VetCareVentanaInicio_2 {
 		panel_2.add(CaptionContraseñaErronea);
 		
 		JLabel fondo1_1 = new JLabel("");
-		fondo1_1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenes/fondopatitas2.jpg")));
+		fondo1_1.setIcon(new ImageIcon(VetCareVentanaInicio_2.class.getResource("/imagenesVentanaInicioSesion/fondopatitas2.jpg")));
 		fondo1_1.setBounds(610, 0, 622, 673);
 		capas.add(fondo1_1);
 		
@@ -179,6 +183,9 @@ public class VetCareVentanaInicio_2 {
 	public JLabel getMensajeError() { return CaptionContraseñaErronea; }
         
         public void mostrar() { VetCare.setVisible(true); }
+
+        public void cerrar()  { VetCare.dispose(); }
+}
 
         public void cerrar()  { VetCare.dispose(); }
 }
