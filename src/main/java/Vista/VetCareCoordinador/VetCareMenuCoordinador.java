@@ -94,6 +94,7 @@ import java.awt.SystemColor;
 			VetCareCoordinador.setBounds(85, 25, 1200, 700);//El tamaño de la ventana también, como recoemndación del profesor
 			VetCareCoordinador.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 			VetCareCoordinador.getContentPane().setLayout(null);
+			VetCareCoordinador.setResizable(false);
 			
 			JLayeredPane capas = new JLayeredPane();
 			capas.setBounds(0, 0, 1194, 881);
