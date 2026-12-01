@@ -65,9 +65,9 @@ import java.awt.SystemColor;
 		    EventQueue.invokeLater(() -> {
 		        try {
 		            VetCareMenuCoordinador window = new VetCareMenuCoordinador();
-		            CampanaModelo campanaModelo = new CampanaModelo();
+		            CampanaModelo campanaModelo = new CampanaModelo();//Falta esta clase
 		            new CampanaControlador(window, campanaModelo);
-		            new ParticipanteControlador(window, new ParticipanteModelo(), campanaModelo);
+		            new ParticipanteControlador(window, new ParticipanteModelo(), campanaModelo);//
 		            window.VetCareCoordinador.setVisible(true);
 		        } catch (Exception e) {
 		            e.printStackTrace();
@@ -89,7 +89,7 @@ import java.awt.SystemColor;
 		}
 		private void initialize() {
 			VetCareCoordinador = new JFrame();
-			VetCareCoordinador.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuCoordinador.class.getResource("/imagenes/VetCarelogo2.png")));//Esta imagen fue reemplazada
+			VetCareCoordinador.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuCoordinador.class.getResource("/imagenesMenuCoordinador/VetCarelogo2.png")));//Esta imagen fue reemplazada
 			VetCareCoordinador.setTitle("VetCare");
 			VetCareCoordinador.setBounds(85, 25, 1200, 700);//El tamaño de la ventana también, como recoemndación del profesor
 			VetCareCoordinador.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -100,10 +100,6 @@ import java.awt.SystemColor;
 			capas.setBounds(0, 0, 1194, 881);
 			VetCareCoordinador.getContentPane().add(capas);
 			
-			// JLabel fondo = new JLabel("");
-			// fondo.setIcon(new ImageIcon(VetCareMenuCoordinador.class.getResource("/imagenes/fonfopatitas4.jpg")));
-			// fondo.setBounds(0, 0, 600, 704);
-			// capas.add(fondo);
 			
 			JPanel panel = new JPanel();
 			panel.setForeground(new Color(219, 112, 147));
@@ -113,13 +109,8 @@ import java.awt.SystemColor;
 			panel.setBounds(52, 55, 1078, 556);
 			capas.add(panel);
 			panel.setLayout(null);
-			
-			// JLabel icono1 = new JLabel("");
-			// icono1.setIcon(new ImageIcon(VetCareMenuCoordinador.class.getResource("/imagenes/Vetcarelogo2.png")));
-			// icono1.setBounds(25, 0, 214, 206);
-			// panel.add(icono1);
-			
-JPanel panelCampaña = new JPanel();
+
+			JPanel panelCampaña = new JPanel();
 			panelCampaña.setBackground(new Color(245, 245, 245));
 			panelCampaña.setBorder(new LineBorder(new Color(220, 220, 220), 2));
 			panelCampaña.setBounds(10, 47, 424, 421);
@@ -314,7 +305,7 @@ JPanel panelCampaña = new JPanel();
 			//comboBoxRazasGatos = new JComboBox<String>();///
 			//comboBoxRazasGatos.setBackground(new Color(255, 240, 245));
 			//comboBoxRazasGatos.setForeground(new Color(119, 136, 153));
-			//comboBoxRazasGatos.setFont(new Font("Constantia", Font.PLAIN, 12));
+			//comboBoxRazasGatos.setFont(new Font("Dialog", Font.PLAIN, 12));
 			//comboBoxRazasGatos.setModel(new DefaultComboBoxModel(new String[] {"Calico"}));
 			//comboBoxRazasGatos.setBounds(258, 115, 210, 22);
 			//panelParticipantes.add(comboBoxRazasGatos);
@@ -323,7 +314,7 @@ JPanel panelCampaña = new JPanel();
 			//comboBoxRazasPerros = new JComboBox<String>();
 			//comboBoxRazasPerros.setModel(new DefaultComboBoxModel(new String[] {"chihuahua"}));
 			//comboBoxRazasPerros.setForeground(new Color(119, 136, 153));
-			//comboBoxRazasPerros.setFont(new Font("Constantia", Font.PLAIN, 12));
+			//comboBoxRazasPerros.setFont(new Font("Dialog", Font.PLAIN, 12));
 			//comboBoxRazasPerros.setBounds(258, 115, 210, 22);
 			//panelParticipantes.add(comboBoxRazasPerros);
 			//comboBoxRazasPerros.setVisible(false);//hacer visible dependiendo de la especie del animal
@@ -365,14 +356,14 @@ JPanel panelCampaña = new JPanel();
 			panel.add(rolTitulo);
 			
 			JLabel fondo2 = new JLabel("");
-			fondo2.setIcon(new ImageIcon(VetCareMenuCoordinador1_2.class.getResource("/imagenes/fonfopatitas4.jpg")));
+			fondo2.setIcon(new ImageIcon(VetCareMenuCoordinador.class.getResource("/imagenesMenuCoordinador/fonfopatitas4.jpg")));
 			fondo2.setBounds(597, 0, 593, 753);
 			capas.add(fondo2);
 			
 			JLabel fondo = new JLabel("");
 			fondo.setBounds(0, 0, 600, 749);
 			VetCareCoordinador.getContentPane().add(fondo);
-			fondo.setIcon(new ImageIcon(VetCareMenuCoordinador1_2.class.getResource("/imagenes/fonfopatitas4.jpg")));
+			fondo.setIcon(new ImageIcon(VetCareMenuCoordinador.class.getResource("/imagenesMenuCoordinador/fonfopatitas4.jpg")));
 		}
 		
 		//GETTERS DEL CONTROLADORS//
@@ -400,5 +391,3 @@ JPanel panelCampaña = new JPanel();
 		public JTextField getCampoRaza() { return campoRaza; }
 
 	}
-
-
