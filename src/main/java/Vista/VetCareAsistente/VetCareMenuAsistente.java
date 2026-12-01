@@ -1,4 +1,4 @@
-package Vista.menuAsistente; //Le añadi el Vista. delante, de nuevo, cambianelo si les genera problemas el nombre del package
+package Vista.VetCareAsistente; //Le añadi el Vista. delante, de nuevo, cambianelo si les genera problemas el nombre del package
 
 import java.awt.EventQueue;
 
@@ -59,7 +59,7 @@ public class VetCareMenuAsistente {
 	private void initialize() {
 		VetCareMenuAsistente = new JFrame();
 		VetCareMenuAsistente.setTitle("VetCare");
-		VetCareMenuAsistente.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuAsistente.class.getResource("/Imagenes/Vetcarelogo2.png")));
+		VetCareMenuAsistente.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuAsistente.class.getResource("/ImagenesMenuAsistente/Vetcarelogo2.png")));
 		VetCareMenuAsistente.setBounds(85, 25, 1200, 700);
 		VetCareMenuAsistente.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		VetCareMenuAsistente.getContentPane().setLayout(null);
@@ -129,12 +129,12 @@ public class VetCareMenuAsistente {
 		botonBuscarEnTabla.setFont(new Font("Dialog", Font.BOLD, 15));
 		
 		JLabel fondo = new JLabel("");
-		fondo.setIcon(new ImageIcon(VetCareMenuAsistente.class.getResource("/Imagenes/fondopatitas6.jpg")));
+		fondo.setIcon(new ImageIcon(VetCareMenuAsistente.class.getResource("/ImagenesMenuAsistente/fondopatitas6.jpg")));
 		fondo.setBounds(0, 0, 600, 663);
 		layeredPane.add(fondo);
 		
 		JLabel fondo_1 = new JLabel("");
-		fondo_1.setIcon(new ImageIcon(VetCareMenuAsistente.class.getResource("/Imagenes/fondopatitas6.jpg")));
+		fondo_1.setIcon(new ImageIcon(VetCareMenuAsistente.class.getResource("/ImagenesMenuAsistente/fondopatitas6.jpg")));
 		fondo_1.setBounds(453, 0, 777, 663);
 		layeredPane.add(fondo_1);
 		
@@ -166,3 +166,4 @@ public class VetCareMenuAsistente {
 		layeredPane.add(botonActualizarTabla_1);
 	}
 }
+
