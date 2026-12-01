@@ -1,4 +1,4 @@
-package Vista.menuAdministrador;//cambiar el nombre de package si les causa problemas
+package Vista.VetCareAdministrador;//cambiar el nombre de package si les causa problemas
 
 import java.awt.Color;
 import java.awt.EventQueue;
@@ -54,7 +54,7 @@ public class VetCareMenuAdministrador {
 	private void initialize() {
 		menuAdministrador = new JFrame();
 		menuAdministrador.setBackground(new Color(255, 255, 255));
-		menuAdministrador.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuAdministrador.class.getResource("/Imagenes/Vetcarelogo2.png")));
+		menuAdministrador.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuAdministrador.class.getResource("/ImagenesMenuAdministrador/Vetcarelogo2.png")));
 		menuAdministrador.setTitle("VetCare");
 		menuAdministrador.setBounds(85, 25, 1200, 700);
 		menuAdministrador.setLocationRelativeTo(null);
@@ -77,7 +77,7 @@ public class VetCareMenuAdministrador {
 		JLabel logoVetCare = new JLabel("");
 		logoVetCare.setBorder(new LineBorder(new Color(255, 255, 255), 15));
 		logoVetCare.setHorizontalAlignment(SwingConstants.CENTER);
-		logoVetCare.setIcon(new ImageIcon(new ImageIcon(VetCareMenuAdministrador.class.getResource("/Imagenes/foto de perfil.png")).getImage().getScaledInstance(150, 154, java.awt.Image.SCALE_SMOOTH)));
+		logoVetCare.setIcon(new ImageIcon(new ImageIcon(VetCareMenuAdministrador.class.getResource("/ImagenesMenuAdministrador/foto de perfil.png")).getImage().getScaledInstance(150, 154, java.awt.Image.SCALE_SMOOTH)));
 		logoVetCare.setBounds(82, 46, 200, 200);
 		menuUniversal.add(logoVetCare);
 
@@ -128,14 +128,14 @@ public class VetCareMenuAdministrador {
 
 		JLabel fondo = new JLabel("");
 		fondo.setFont(new Font("Dialog", Font.BOLD, 15));
-		fondo.setIcon(new ImageIcon(VetCareMenuAdministrador.class.getResource("/Imagenes/fondopatitas.jpg")));
+		fondo.setIcon(new ImageIcon(VetCareMenuAdministrador.class.getResource("/ImagenesMenuAdministrador/fondopatitas.jpg")));
 		fondo.setBounds(0, 0, 781, 661);
 		capasMenuAdministrador.add(fondo);
 
 		JLabel fondo2 = new JLabel("");
 		fondo2.setForeground(new Color(119, 136, 153));
 		capasMenuAdministrador.setLayer(fondo2, 0);
-		fondo2.setIcon(new ImageIcon(VetCareMenuAdministrador.class.getResource("/Imagenes/fondopatitas.jpg")));
+		fondo2.setIcon(new ImageIcon(VetCareMenuAdministrador.class.getResource("/ImagenesMenuAdministrador/fondopatitas.jpg")));
 		fondo2.setBounds(736, 0, 615, 661);
 		capasMenuAdministrador.add(fondo2);
 
@@ -203,6 +203,9 @@ public class VetCareMenuAdministrador {
 			new String[] { "Nombre", "Género", "Raza" }
 		));
 		scrollAnimales.setViewportView(tablaAnimalesAdmin);
+
+	}
+}
 
 	}
 }
