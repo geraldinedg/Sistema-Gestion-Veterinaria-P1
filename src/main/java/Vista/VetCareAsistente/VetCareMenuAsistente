@@ -18,10 +18,12 @@ import javax.swing.JMenuItem;
 import javax.swing.JTable;
 import java.awt.Toolkit;
 import javax.swing.ImageIcon;
+import java.awt.SystemColor;
 //EL JMenu que hay más abajo se supone que contiene las tres tabla principales, animales, dueños y participantes de campañas,
 // dependiedo de la que elija el usuario le permitira visualizar lso datos,
 //hasta el momento no hemos pensando en qué otra cosa puede realizar el asistente, sin que se repita(Más de lo que ya hemos hecho)
 //Si el usuario no ha seleccionado una tabla se mostrara el Jtable vacio
+
 public class VetCareMenuAsistente {
 
 	private JFrame VetCareMenuAsistente;
@@ -61,7 +63,7 @@ public class VetCareMenuAsistente {
 		VetCareMenuAsistente.setBounds(85, 25, 1200, 700);
 		VetCareMenuAsistente.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		VetCareMenuAsistente.getContentPane().setLayout(null);
-		VetCareMenuAsistente.setResizable(false);//Esto es para desactivar el botón de pantalla completa
+		VetCareMenuAsistente.setResizable(false);
 		
 		JLayeredPane layeredPane = new JLayeredPane();
 		layeredPane.setBounds(0, 0, 1284, 661);
@@ -71,12 +73,12 @@ public class VetCareMenuAsistente {
 		layeredPane.setLayer(panel, 2);
 		panel.setBorder(new LineBorder(new Color(220, 220, 220), 2));
 		panel.setBackground(new Color(255, 250, 250));
-		panel.setBounds(121, 131, 927, 435);
+		panel.setBounds(70, 90, 1049, 476);
 		layeredPane.add(panel);
 		panel.setLayout(null);
 		
 		JScrollPane Busqueda = new JScrollPane();
-		Busqueda.setBounds(10, 51, 907, 373);
+		Busqueda.setBounds(27, 51, 992, 373);
 		panel.add(Busqueda);
 		
 		tableDeAnimales = new JTable();
@@ -85,9 +87,9 @@ public class VetCareMenuAsistente {
 		Busqueda.setViewportView(tableDeAnimales);
 		
 		JMenuBar menuBarBusquedaAsistente = new JMenuBar();
+		menuBarBusquedaAsistente.setBounds(27, 22, 891, 30);
 		menuBarBusquedaAsistente.setBackground(new Color(245, 245, 245));
 		menuBarBusquedaAsistente.setFont(new Font("Dialog", Font.PLAIN, 12));
-		menuBarBusquedaAsistente.setBounds(10, 22, 818, 30);
 		panel.add(menuBarBusquedaAsistente);
 		
 		JMenu tituloJMenu = new JMenu("Menú acciones");
@@ -120,9 +122,9 @@ public class VetCareMenuAsistente {
 		textoBusqueda.setBackground(new Color(255, 240, 245));
 		
 		JButton botonBuscarEnTabla = new JButton("Buscar");
+		botonBuscarEnTabla.setBounds(909, 22, 110, 30);
 		botonBuscarEnTabla.setBackground(new Color(220, 220, 220));
 		botonBuscarEnTabla.setForeground(new Color(119, 136, 153));
-		botonBuscarEnTabla.setBounds(824, 22, 93, 30);
 		panel.add(botonBuscarEnTabla);
 		botonBuscarEnTabla.setFont(new Font("Dialog", Font.BOLD, 15));
 		
@@ -139,22 +141,28 @@ public class VetCareMenuAsistente {
 		JLabel Texto = new JLabel("Asistente ");
 		layeredPane.setLayer(Texto, 4);
 		Texto.setFont(new Font("Dialog", Font.BOLD, 30));
-		Texto.setBounds(124, 83, 169, 54);
+		Texto.setBounds(121, 44, 169, 54);
 		layeredPane.add(Texto);
 		
 		JButton botonVolver = new JButton("Volver");
 		botonVolver.setBackground(new Color(220, 20, 60));
 		botonVolver.setForeground(new Color(255, 255, 255));
 		layeredPane.setLayer(botonVolver, 4);
-		botonVolver.setBounds(124, 571, 238, 23);
+		botonVolver.setBounds(70, 571, 238, 23);
 		layeredPane.add(botonVolver);
 		
-		JButton botonActualizarTabla = new JButton("Actualizar tabla\r\n");
-		layeredPane.setLayer(botonActualizarTabla, 4);
-		botonActualizarTabla.setForeground(Color.WHITE);
-		botonActualizarTabla.setBackground(new Color(221, 160, 221));
-		botonActualizarTabla.setBounds(810, 571, 238, 23);
-		layeredPane.add(botonActualizarTabla);
+		JButton botonEditarTabla = new JButton("Editar tabla\r\n");
+		layeredPane.setLayer(botonEditarTabla, 4);
+		botonEditarTabla.setForeground(Color.WHITE);
+		botonEditarTabla.setBackground(new Color(128, 0, 128));
+		botonEditarTabla.setBounds(950, 571, 169, 23);
+		layeredPane.add(botonEditarTabla);
+		
+		JButton botonActualizarTabla_1 = new JButton("Actualizar tabla\r\n");
+		layeredPane.setLayer(botonActualizarTabla_1, 3);
+		botonActualizarTabla_1.setForeground(Color.WHITE);
+		botonActualizarTabla_1.setBackground(SystemColor.controlDkShadow);
+		botonActualizarTabla_1.setBounds(702, 571, 238, 23);
+		layeredPane.add(botonActualizarTabla_1);
 	}
-
 }
