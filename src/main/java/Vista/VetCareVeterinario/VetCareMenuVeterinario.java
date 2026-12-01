@@ -1,18 +1,15 @@
-package Vista.menuVeterinario1_2; //le añadí el Vista. al package, fijense en eso, 
+package Vista.VetCareVeterinario; //le añadí el Vista. al package, fijense en eso, 
 
 import java.awt.EventQueue;
 
 import javax.swing.JFrame;
 import java.awt.Toolkit;
 import javax.swing.JLayeredPane;
-import java.awt.BorderLayout;
 import javax.swing.JPanel;
 import java.awt.Color;
 import javax.swing.JLabel;
 import javax.swing.ImageIcon;
 import java.awt.Font;
-import javax.swing.border.BevelBorder;
-import javax.swing.border.CompoundBorder;
 import javax.swing.border.LineBorder;
 import javax.swing.JTextField;
 import javax.swing.JRadioButton;
@@ -26,7 +23,7 @@ import javax.swing.JScrollPane;
 import javax.swing.JTable;
 import java.awt.SystemColor;
 
-public class VetCareVentanaVeterinario1_2 {
+public class VetCareMenuVeterinario {
 
 	private JFrame VetCareVeterinario;
 	private JTextField nombreAnimal;
@@ -49,7 +46,7 @@ public class VetCareVentanaVeterinario1_2 {
 		EventQueue.invokeLater(new Runnable() {
 			public void run() {
 				try {
-					VetCareVentanaVeterinario1_2 window = new VetCareVentanaVeterinario1_2();
+					VetCareMenuVeterinario window = new VetCareMenuVeterinario();
 					window.VetCareVeterinario.setVisible(true);
 				} catch (Exception e) {
 					e.printStackTrace();
@@ -61,7 +58,7 @@ public class VetCareVentanaVeterinario1_2 {
 	/**
 	 * Create the application.
 	 */
-	public VetCareVentanaVeterinario1_2() {
+	public VetCareMenuVeterinario() {
 		initialize();
 	}
 
@@ -71,7 +68,7 @@ public class VetCareVentanaVeterinario1_2 {
 	private void initialize() {
 		VetCareVeterinario = new JFrame();
 		VetCareVeterinario.setTitle("VetCare");
-		VetCareVeterinario.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareVentanaVeterinario1_2.class.getResource("/Imagenes/Vetcarelogo2.png")));
+		VetCareVeterinario.setIconImage(Toolkit.getDefaultToolkit().getImage(VetCareMenuVeterinario.class.getResource("/ImagenesMenuVeterinario/Vetcarelogo2.png")));
 		VetCareVeterinario.setBounds(85, 25, 1200, 700);
 		VetCareVeterinario.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		VetCareVeterinario.getContentPane().setLayout(null);
@@ -90,7 +87,7 @@ public class VetCareVentanaVeterinario1_2 {
 		panel.setLayout(null);
 		
 		JLabel lblNewLabel = new JLabel("");
-		lblNewLabel.setIcon(new ImageIcon(VetCareVentanaVeterinario1_2.class.getResource("/Imagenes/Vetcarelogo2.png")));
+		lblNewLabel.setIcon(new ImageIcon(VetCareMenuVeterinario.class.getResource("/ImagenesMenuVeterinario/Vetcarelogo2.png")));
 		lblNewLabel.setBounds(72, 23, 221, 201);
 		panel.add(lblNewLabel);
 		
@@ -173,12 +170,12 @@ public class VetCareVentanaVeterinario1_2 {
 		panel_1.add(texto4);
 		
 		JLabel icono1 = new JLabel("");
-		icono1.setIcon(new ImageIcon(new ImageIcon(VetCareVentanaVeterinario1_2.class.getResource("/Imagenes/cat.png")).getImage().getScaledInstance(60, 60, java.awt.Image.SCALE_SMOOTH)));
+		icono1.setIcon(new ImageIcon(new ImageIcon(VetCareMenuVeterinario.class.getResource("/ImagenesMenuVeterinario/cat.png")).getImage().getScaledInstance(60, 60, java.awt.Image.SCALE_SMOOTH)));
 		icono1.setBounds(30, 246, 66, 60);
 		panel_1.add(icono1);
 		
 		JLabel icono1_1 = new JLabel("");
-		icono1_1.setIcon(new ImageIcon(new ImageIcon(VetCareVentanaVeterinario1_2.class.getResource("/Imagenes/perritohueso.png")).getImage().getScaledInstance(80, 80, java.awt.Image.SCALE_SMOOTH)));
+		icono1_1.setIcon(new ImageIcon(new ImageIcon(VetCareMenuVeterinario.class.getResource("/ImagenesMenuVeterinario/perritohueso.png")).getImage().getScaledInstance(80, 80, java.awt.Image.SCALE_SMOOTH)));
 		icono1_1.setBounds(86, 248, 66, 60);
 		panel_1.add(icono1_1);
 		
@@ -364,7 +361,7 @@ public class VetCareVentanaVeterinario1_2 {
 		panel.add(botonVolverFrameInicial);
 		
 		JLabel fondo1 = new JLabel("");
-		fondo1.setIcon(new ImageIcon(VetCareVentanaVeterinario1_2.class.getResource("/Imagenes/fondopatitas.jpg")));
+		fondo1.setIcon(new ImageIcon(VetCareMenuVeterinario.class.getResource("/ImagenesMenuVeterinario/fondopatitas.jpg")));
 		fondo1.setBounds(0, -12, 654, 716);
 		capas.add(fondo1);
 		
@@ -372,6 +369,6 @@ public class VetCareVentanaVeterinario1_2 {
 		capas.setLayer(fondo2, 1);
 		fondo2.setBounds(468, -12, 839, 716);
 		capas.add(fondo2);
-		fondo2.setIcon(new ImageIcon(VetCareVentanaVeterinario1_2.class.getResource("/Imagenes/fondopatitas.jpg")));
+		fondo2.setIcon(new ImageIcon(VetCareMenuVeterinario.class.getResource("/ImagenesMenuVeterinario/fondopatitas.jpg")));
 	}
 }
